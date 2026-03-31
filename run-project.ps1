@@ -1,0 +1,2 @@
+Start-Process powershell -ArgumentList "-NoExit","-Command","cd backend; .\venv\Scripts\Activate; python train_model.py; python app.py"
+Start-Process powershell -ArgumentList "-NoExit","-Command","cd sentinel-watch; npm run dev"

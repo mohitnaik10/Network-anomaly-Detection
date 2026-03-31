@@ -1,0 +1,11 @@
+duration,src_bytes,dst_bytes,count,protocol_type,service,flag,srv_count,same_srv_rate,dst_host_count,label
+10,120,80,5,tcp,http,SF,5,0.80,12,normal
+12,140,95,6,tcp,http,SF,6,0.82,13,normal
+9,100,70,4,udp,dns,SF,4,0.60,10,normal
+50,900,850,30,tcp,http,S0,28,0.95,40,dos
+60,1000,920,35,tcp,http,REJ,33,0.97,45,dos
+55,950,880,32,tcp,ftp,S0,31,0.96,42,probe
+70,1100,980,40,tcp,http,REJ,39,0.99,50,dos
+15,200,150,10,tcp,ssh,SF,10,0.70,20,r2l
+20,300,200,12,tcp,http,SF,12,0.75,25,probe
+18,250,180,11,udp,dns,SF,11,0.65,22,u2r
